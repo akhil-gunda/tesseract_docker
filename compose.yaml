@@ -1,8 +1,14 @@
-# The included files of the other repositories exist only after
-#   vcs import workspace/src < example_UR.repos
+# Everything is started from this folder. Import the repositories first, because the included files
+# come from them:
+#   vcs import workspace/src < workshop.repos
 include:
-  # Python clients: their own image and compose file (revised_planning_client_py/docker).
+  # Planning server, trajectory conversion service and RViz.
+  - path: workspace/src/planning_playground/revised_planning_server/docker/compose.yaml
+  # Python client.
   - path: workspace/src/planning_playground/revised_planning_client_py/docker/compose.yaml
+  # Mock robot and robot descriptions.
+  - path: workspace/src/descriptions/simple_ur_cell/docker/docker-compose.yml
+  # Services of this repository: trajectory executor and development shells.
   - path:
       - compose.run.yaml
       - compose.build.yaml

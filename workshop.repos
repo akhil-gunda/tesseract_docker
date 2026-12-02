@@ -1,0 +1,14 @@
+# The repositories of the workshop:  vcs import workspace/src < workshop.repos
+repositories:
+  planning_playground/revised_planning_server:
+    type: git
+    url: https://github.com/akhil-gunda/revised_planning_server.git
+    version: ros2
+  planning_playground/revised_planning_client_py:
+    type: git
+    url: https://github.com/akhil-gunda/revised_planning_client_py.git
+    version: ros2
+  descriptions/simple_ur_cell:
+    type: git
+    url: https://github.com/akhil-gunda/simple_ur_cell.git
+    version: ros2
