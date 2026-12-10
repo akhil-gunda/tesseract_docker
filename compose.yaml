@@ -8,7 +8,3 @@ include:
   - path: workspace/src/planning_playground/revised_planning_client_py/docker/compose.yaml
   # Mock robot and robot descriptions.
   - path: workspace/src/descriptions/simple_ur_cell/docker/docker-compose.yml
-  # Services of this repository: trajectory executor and development shells.
-  - path:
-      - compose.run.yaml
-      - compose.build.yaml
