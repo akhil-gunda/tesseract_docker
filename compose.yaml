@@ -1,10 +1,10 @@
-# Everything is started from this folder. Import the repositories first, because the included files
-# come from them:
-#   vcs import workspace/src < workshop.repos
+# Everything is started from this folder. The other repositories are next to it, because the included
+# files come from them. Import them first:
+#   vcs import .. < workshop.repos
 include:
   # Planning server, trajectory conversion service and RViz.
-  - path: workspace/src/planning_playground/revised_planning_server/docker/compose.yaml
+  - path: ../revised_planning_server/docker/compose.yaml
   # Python client.
-  - path: workspace/src/planning_playground/revised_planning_client_py/docker/compose.yaml
+  - path: ../revised_planning_client_py/docker/compose.yaml
   # Mock robot and robot descriptions.
-  - path: workspace/src/descriptions/simple_ur_cell/docker/docker-compose.yml
+  - path: ../simple_ur_cell/docker/docker-compose.yml
